@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="./assets/kenny-banner.png"
+    src="[https://lh3.googleusercontent.com/d/1ddc428xLPUYLXsXZgpAvWt2OhCdIuK1-](https://lh3.googleusercontent.com/d/1ddc428xLPUYLXsXZgpAvWt2OhCdIuK1-)"
     alt="野生肯尼 Kenny Ponders — 在 AI 与哲学的荒野中，做探索未知的漫游者"
     width="100%"
   />
